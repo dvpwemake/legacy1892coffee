@@ -16,8 +16,14 @@
     <meta property="og:description" content="Coffee, community, and mild cognitive impairment — what the research suggests, and how Legacy 1892 supports whole-person wellness.">
     <meta property="og:url" content="https://legacy1892.coffee/coffee_mic.html">
     <meta property="og:image" content="https://legacy1892.coffee/img/coffeeMCI4.jpg">
+    <meta property="og:image:width" content="1280">
+    <meta property="og:image:height" content="720">
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Coffee &amp; MCI | Brain Health Brief">
+    <meta name="twitter:description" content="Coffee, community, and mild cognitive impairment — what the research suggests, and how Legacy 1892 supports whole-person wellness.">
     <meta name="twitter:image" content="https://legacy1892.coffee/img/coffeeMCI4.jpg">
+    <link rel="icon" href="favicon.ico">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
@@ -498,7 +504,7 @@
         <a href="#summary" class="btn-main">Read the Brief</a>
     </div>
     <div class="hero-image">
-        <img src="img/coffeeMCI4.jpg" alt="Multi-generational family preparing pour-over coffee together in a warm home kitchen" width="1200" height="800" fetchpriority="high">
+        <img src="img/coffeeMCI4.jpg" alt="Multi-generational family preparing pour-over coffee together in a warm home kitchen" width="1280" height="720" fetchpriority="high" decoding="async">
     </div>
 </header>
 
@@ -651,60 +657,16 @@
     <div class="gold-text">AppChurch Global Foundation</div>
     <p>501(c)(3) Nonprofit Organization</p>
     <p>Legacy1892: A Project of AppChurch Global Foundation</p>
-    <p>San Diego, CA | New York, NJ</p>
+    <p>San Diego, CA | New York, NY</p>
     <div class="footer-links">
         <a href="index.html">Home</a>
         <a href="coffee_mic.html">Health</a>
         <a href="privacy.html">Privacy</a>
         <a href="terms.html">Terms of Use</a>
     </div>
-    <p style="margin-top:14px;">&copy; 2020–<span id="year"></span> AppChurch Global Foundation. All rights reserved.</p>
-    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+    <p style="margin-top:14px;">&copy; 2020–<span id="current-year"></span> AppChurch Global Foundation. All rights reserved.</p>
 </footer>
-
-<script>
-(function () {
-    const nav = document.querySelector('nav[aria-label="Primary"]');
-    const toggle = document.querySelector('.nav-toggle');
-    const navLinks = document.getElementById('primary-nav');
-    if (!nav || !toggle || !navLinks) return;
-
-    const mobileBreakpoint = 1024;
-
-    const updateNavOffset = function () {
-        document.documentElement.style.setProperty('--nav-offset', nav.offsetHeight + 'px');
-    };
-
-    const setMenuState = function (open) {
-        nav.classList.toggle('is-open', open);
-        document.body.classList.toggle('nav-open', open);
-        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-        toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-    };
-
-    toggle.addEventListener('click', function () {
-        updateNavOffset();
-        setMenuState(!nav.classList.contains('is-open'));
-    });
-
-    navLinks.querySelectorAll('a').forEach(function (link) {
-        link.addEventListener('click', function () {
-            setMenuState(false);
-        });
-    });
-
-    document.addEventListener('keydown', function (event) {
-        if (event.key === 'Escape') setMenuState(false);
-    });
-
-    window.addEventListener('resize', function () {
-        updateNavOffset();
-        if (window.innerWidth > mobileBreakpoint) setMenuState(false);
-    });
-
-    updateNavOffset();
-})();
-</script>
+<script src="site.js"></script>
 
 </body>
 </html>

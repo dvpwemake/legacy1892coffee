@@ -1,0 +1,8 @@
+{
+  "name": "legacy1892",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/pages.test.mjs"
+  }
+}
